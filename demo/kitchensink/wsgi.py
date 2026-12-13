@@ -7,6 +7,7 @@ For more information on this file, see
 https://docs.djangoproject.com/en/1.10/howto/deployment/wsgi/
 """
 
+import utils.net
 import utils.clients
 import utils.http_session
 import utils.transport
